@@ -1,0 +1,33 @@
+{
+  "video": "data/videos/red-panda.mp4",
+  "frames": 300,
+  "iou_match_threshold": 0.5,
+  "comparisons": [
+    {
+      "reference": "pytorch_fp32",
+      "candidate": "onnx_cuda_fp32",
+      "frames": 300,
+      "reference_detections": 649,
+      "candidate_detections": 648,
+      "matched_detections_iou_0_5": 648,
+      "precision_against_reference": 1.0,
+      "recall_against_reference": 0.9984591679506933,
+      "mean_matched_iou": 0.9993357473102572,
+      "equal_detection_count_frames": 299,
+      "equal_detection_count_fraction": 0.9966666666666667
+    },
+    {
+      "reference": "pytorch_fp32",
+      "candidate": "tensorrt_fp16",
+      "frames": 300,
+      "reference_detections": 649,
+      "candidate_detections": 644,
+      "matched_detections_iou_0_5": 642,
+      "precision_against_reference": 0.9968944099378882,
+      "recall_against_reference": 0.9892141756548536,
+      "mean_matched_iou": 0.9974161862632939,
+      "equal_detection_count_frames": 291,
+      "equal_detection_count_fraction": 0.97
+    }
+  ]
+}

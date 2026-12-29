@@ -1,0 +1,48 @@
+{
+  "video": "data/videos/red-panda.mp4",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "results": [
+    {
+      "backend": "pytorch_fp32",
+      "model": "yolo11n.pt",
+      "frames": 300,
+      "warmup_iterations": 20,
+      "mean_latency_ms": 7.951986033003777,
+      "median_latency_ms": 7.870002475101501,
+      "p95_latency_ms": 8.341482220566832,
+      "p99_latency_ms": 9.370420226478016,
+      "throughput_fps": 125.75474804025288,
+      "mean_detections_per_frame": 2.1633333333333336,
+      "frames_with_detections": 300,
+      "speedup_vs_pytorch": 1.0
+    },
+    {
+      "backend": "onnx_cuda_fp32",
+      "model": "models/yolo11n_fp32.onnx",
+      "frames": 300,
+      "warmup_iterations": 20,
+      "mean_latency_ms": 4.506695960493137,
+      "median_latency_ms": 4.433503985637799,
+      "p95_latency_ms": 4.723601948353462,
+      "p99_latency_ms": 5.096370597020723,
+      "throughput_fps": 221.89204880166284,
+      "mean_detections_per_frame": 2.16,
+      "frames_with_detections": 300,
+      "speedup_vs_pytorch": 1.7644824729054154
+    },
+    {
+      "backend": "tensorrt_fp16",
+      "model": "models/yolo11n_fp16.engine",
+      "frames": 300,
+      "warmup_iterations": 20,
+      "mean_latency_ms": 1.9240851898211986,
+      "median_latency_ms": 1.9930584821850061,
+      "p95_latency_ms": 2.024927028105594,
+      "p99_latency_ms": 2.0390440453775227,
+      "throughput_fps": 519.7275075397924,
+      "mean_detections_per_frame": 2.1466666666666665,
+      "frames_with_detections": 300,
+      "speedup_vs_pytorch": 4.132865880924295
+    }
+  ]
+}

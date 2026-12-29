@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "warmup_frames": 100,
+  "measured_frames": 1000,
+  "image_size": [640, 640],
+  "batch_size": 1,
+  "confidence_threshold": 0.25,
+  "nms_iou_threshold": 0.7,
+  "tracker": "bytetrack",
+  "precisions": ["fp32", "fp16", "int8"],
+  "latency_percentiles": [50, 95],
+  "include_decode_in_end_to_end": true
+}

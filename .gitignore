@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+artifacts/
+runs/
+data/
+models/
+*.engine
+*.onnx
+*.pt
+*.pth
+build/
+cmake-build-*/
+.env
+
+/logs/
